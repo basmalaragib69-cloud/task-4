@@ -1,0 +1,195 @@
+body {
+    margin: 0;
+
+}
+
+.container{
+    margin: auto;
+    width: 90%;
+}
+#session1{
+    margin: auto;
+    background-color: rgb(246, 242, 234); 
+    width: 100%;
+    padding: 50px 0;
+    background-image: url(imgs/dina-seafood-1.png) ;
+    background-position: 50% 0%;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+
+}
+.introdacion{
+    float: left;
+    width: 40%;
+    
+}
+.introdacion1{
+    float:right;
+    width: 32%;
+}
+
+
+.introdacion h1{
+    font-family:"Playfair Display";
+    font-weight: 700;
+    font-size: 112PX;
+    color: rgb(39, 78, 186);
+
+}
+.introdacion button{
+    color:rgb(255, 255, 255);
+    background-color: rgb(234, 42, 61);
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    font-size: 20px;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+}
+.introdacion1 p{
+    text-align:left;
+    line-height:1.6 ;
+    font-family: "Raleway";
+    font-size: 30px;
+    font-weight: 400;
+    color: rgb(31, 53, 113);
+}
+.item{
+    font-family: "Raleway";
+    font-size:17px ;
+    font-weight:500 ;
+    color:rgb(39, 78, 186) ;
+    margin-top: 50px;
+    margin-bottom: 7px;
+    text-decoration:underline;
+    line-height: 1.9;
+}
+.p p{
+    text-align:left;
+    line-height:1.6 ;
+    margin: auto;
+    font-family: "Raleway";
+    font-size: 20px;
+    font-weight: 400;
+    color: rgb(31, 53, 113);
+}
+.gallary-item{
+    width: 25%;
+    float: left;
+}
+.gallary-item img{
+    width: 100%;
+    vertical-align: bottom;
+}
+.clr{
+    clear: both;
+}
+#session3{
+    background-color: rgb(246, 242, 234);
+    width: 100%;
+    margin: auto;
+}
+
+#session3 .history{
+    width: 48%;
+    float: left;
+}
+
+.data{
+    text-align:left;
+    line-height:1.6 ;
+    font-family: "Raleway";
+    font-size: 20px;
+    font-weight: 400;
+    color: rgb(31, 53, 113); 
+}
+.header{
+    float: right;
+    width: 40%;
+}
+.header h2{
+    font-family:"Playfair Display";
+    font-weight: 700;
+    font-size: 64PX;
+    color: rgb(39, 78, 186);
+    margin-top: 0;
+}
+.header p{
+    text-align:left;
+    line-height:1.6 ;
+    margin: auto;
+    font-family: "Raleway";
+    font-size: 20px;
+    font-weight: 400;
+    color: rgb(31, 53, 113);
+}
+.header button{
+    color:rgb(255, 255, 255);
+    background-color: rgb(234, 42, 61);
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    font-size: 30px;
+    border:none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+#images .img{
+    background-color: rgb(246, 242, 234);
+    width: 25%;
+    float: left;
+    text-align: center;
+}
+img{
+    width: 50%;
+}
+#menu{
+    background-color:  rgb(246, 242, 234);
+    text-align: center;
+    padding: 50px 0;
+}
+.menu-hedder span{
+    font-family: "Raleway";
+    font-size:17px ;
+    font-weight:500 ;
+    color:rgb(39, 78, 186) ;
+}
+.menu-hedder h2{
+    font-family:"Playfair Display";
+    font-weight: 700;
+    font-size: 64PX;
+    color: rgb(39, 78, 186);
+    margin: 0;
+}
+.contener{
+    width: 90%;
+    margin: auto;
+}
+.menu1{
+    width: 33.33%;
+    float: left;
+}
+.menu1 h3{
+font-family:"Playfair Display";
+    font-weight: 600;
+    font-size: 16PX;
+    color: rgb(39, 78, 186);
+}
+.menu1 p{
+font-family:"Raleway";
+    font-weight: 400;
+    font-size: 14PX;
+    color: rgb(31, 53, 113);
+}
+.menu1 span{
+font-family:"Raleway";
+    font-weight: 600;
+    font-size: 14PX;
+    color: rgb(234, 42, 61);
+}
